@@ -1,0 +1,6 @@
+{
+  "name": "Portal Resmi DPM Universitas Nusantara",
+  "description": "Portal informasi resmi Dewan Perwakilan Mahasiswa Universitas Nusantara: JDIH Kampus, Statistik Legislasi, Agenda Sidang Paripurna, Berita Parlemen, dan Kanal E-Aspirasi Mahasiswa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
